@@ -1,0 +1,9 @@
+Processo: 508 | Data/Hora: 31/08/2026 10:10:14 | Cliente: 127.0.0.1
+Processo: 508 | Data/Hora: 31/08/2026 10:10:14 | Cliente: 127.0.0.1
+Processo: 508 | Data/Hora: 31/08/2026 10:10:14 | Cliente: 127.0.0.1
+Processo: 24280 | Data/Hora: 31/08/2026 10:17:16 | Cliente: 127.0.0.1
+Processo: 24280 | Data/Hora: 31/08/2026 10:17:37 | Cliente: 127.0.0.1
+Processo: 24280 | Data/Hora: 31/08/2026 10:17:38 | Cliente: 127.0.0.1
+Processo: 24280 | Data/Hora: 31/08/2026 10:17:39 | Cliente: 127.0.0.1
+Processo: 24280 | Data/Hora: 31/08/2026 10:17:40 | Cliente: 127.0.0.1
+Processo: 24280 | Data/Hora: 31/08/2026 10:18:26 | Cliente: 127.0.0.1
